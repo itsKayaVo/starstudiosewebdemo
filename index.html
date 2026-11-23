@@ -73,11 +73,6 @@
                     <h3>Devon Castro</h3>
                     <p class="director-role">CEO</p>
                 </a>
-                <a class="director-card" data-director="melgel">
-                    <div class="director-avatar"><img src="assets/directors/melgel.png" alt="Anyelo Llerena"></div>
-                    <h3>Anyelo Llerena</h3>
-                    <p class="director-role">Co-CEO</p>
-                </a>
                 <a class="director-card" data-director="socks">
                     <div class="director-avatar"><img src="assets/directors/socks.jpg" alt="Sophie Reece"></div>
                     <h3>Sophie Reece</h3>
@@ -104,6 +99,9 @@
         <section class="projects">
             <h2>OUR PROJECTS</h2>
 
+            <!-- KBWW is hidden for now while it gets expanded. Uncomment this
+                 card (and the kazz-bibble entry in careers/js/careers-data.js)
+                 to put it back on the site.
             <a href="KBWW" class="project">
                 <div class="project-text">
                     <h3>KAZZ AND BIBBLE: WANNABE WIZARDS</h3>
@@ -114,6 +112,7 @@
                 </div>
                 <span class="project-arrow">›</span>
             </a>
+            -->
 
             <a href="ISOAS" class="project">
                 <div class="project-text">
@@ -156,12 +155,15 @@
                     Contact us here
                 </span>
             </a>
-            <a href="mailto:partnerships@starstudiosproductionco.com" class="contact-bar-btn contact-bar-btn--partnership">
-                <span class="contact-bar-text">
-                    <strong>WANT TO PARTNER WITH US?</strong>
-                    Let's work together
-                </span>
-            </a>
+            <div class="contact-bar-item">
+                <a href="mailto:partnerships@starstudiosproductionco.com" class="contact-bar-btn contact-bar-btn--partnership">
+                    <span class="contact-bar-text">
+                        <strong>WANT TO PARTNER WITH US?</strong>
+                        Let's work together
+                    </span>
+                </a>
+                <p class="contact-bar-note">(This is not the correct email to pitch for shows or other ideas; it is for partnerships with other teams and individuals.)</p>
+            </div>
 
         </section>
 
@@ -178,7 +180,6 @@
     // Paste a full social link between the quotes for any director card you want to make clickable.
     const directorSocialLinks = {
         itskayavo: 'https://www.youtube.com/@itsKayaVo',
-        melgel: 'https://x.com/SuperDog0270',
         socks: 'https://www.youtube.com/@RealSockzzz',
         lunar: 'https://www.youtube.com/@The_Lunarcorn8650',
         chai: 'https://www.youtube.com/@Christopher_VA',

@@ -48,6 +48,29 @@
     opacity: 0.85;
 }
 
+.contact-bar-item {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 220px;
+}
+
+.contact-bar-item .contact-bar-btn {
+    flex: 1;
+    width: 100%;
+}
+
+.contact-bar-note {
+    margin: 0;
+    padding: 0 6px;
+    font-size: 12px;
+    line-height: 1.45;
+    text-align: center;
+    color: #EDE9FF;
+    opacity: 0.6;
+}
+
 .contact-bar-text strong {
     font-size: 15px;
     opacity: 1;
@@ -58,4 +81,5 @@
 @media (max-width: 768px) {
     .contact-bar { flex-direction: column; }
     .contact-bar-btn { min-width: unset; }
+    .contact-bar-item { min-width: unset; }
 }

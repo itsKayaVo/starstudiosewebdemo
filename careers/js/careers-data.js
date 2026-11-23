@@ -10,7 +10,8 @@ const STUDIO_ABOUT = "Star Studios is an indie animation studio focused on origi
 /* Every publicly listed production. Keep this in sync with the
    projects shown on the homepage. */
 const PROJECTS = [
-  { id: "kazz-bibble", name: "Kazz & Bibble: Wannabe Wizards", loadingIcon: "kbww.gif" },
+  // Hidden for now while KBWW gets expanded. Uncomment to relist it.
+  // { id: "kazz-bibble", name: "Kazz & Bibble: Wannabe Wizards", loadingIcon: "kbww.gif" },
   { id: "scared-alotta-stuff", name: "I'm Scared of Alotta Stuff", loadingIcon: "isoas.gif" },
   { id: "home-sweet-home", name: "Home Sweet Home", loadingIcon: "hsh.gif" },
   { id: "pibby-armageddon", name: "Learning With Pibby: Armageddon", loadingIcon: "pibby.gif" },
@@ -126,6 +127,13 @@ const ROLES = {
     summary: "3D Compositors assemble rendered elements into polished final shots that match the director's vision.",
     duties: ["Composite rendered 3D passes into final shots.", "Balance lighting, color, and effects between elements.", "Deliver organized files and revised shots on schedule."],
     requirements: ["Comprehensive understanding and proficiency in Blender."], software: ["Blender"], bonus: COMMON_BONUS
+  },
+  "writer": {
+    title: "Writer", tag: "Story", type: "Remote", status: "Volunteer+",
+    summary: "Writers turn concepts into scripts with clear structure, character voice, and pacing the rest of production can build from.",
+    duties: ["Write and revise scripts for approved episodes and shorts.", "Develop plots, character voices, and dialogue that fit each production's tone.", "Apply notes from the story team and deliver drafts on schedule."],
+    requirements: ["Strong grasp of story structure, pacing, and character-driven dialogue.", "Ability to write to a consistent tone, format, and style across episodes.", "Proficiency in Google Docs or another script-writing app that supports shared notes and comments."],
+    software: ["Google Docs"], bonus: COMMON_BONUS
   },
   "storyboard-artist": {
     title: "Storyboard Artist", tag: "Story", type: "Remote", status: "Volunteer+",

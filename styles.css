@@ -438,12 +438,6 @@ body {
     --director-glow: rgba(252, 145, 220, 0.5);
 }
 
-.director-card[data-director="melgel"] {
-    --director-color-one: #F9ECC5;
-    --director-color-two: #69B655;
-    --director-glow: rgba(158, 205, 112, 0.5);
-}
-
 .director-card[data-director="itskayavo"] {
     --director-color-one: #E1DFD7;
     --director-color-two: #95857D;
